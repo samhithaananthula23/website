@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Professional Portfolio | Samhitha Ananthula</title>
+    <style>
+        /* Base styles using basic CSS properties */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.7;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            color: #2c3e50;
+        }
+
+        /* Container to center content */
+        .wrapper {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #ffffff;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* Professional Header Section */
+        header {
+            background-color: #1a2a6c;
+            color: #ffffff;
+            padding: 50px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .contact-bar {
+            margin-top: 15px;
+            font-size: 0.9em;
+            color: #d1d8e0;
+        }
+
+        .contact-bar a {
+            color: #ffffff;
+            text-decoration: none;
+            border-bottom: 1px solid #d1d8e0;
+        }
+
+        .contact-bar a:hover {
+            color: #74b9ff;
+        }
+
+        /* Main Content Layout */
+        .content {
+            padding: 40px 60px;
+        }
+
+        /* Section Headings */
+        h2 {
+            color: #1a2a6c;
+            border-left: 5px solid #1a2a6c;
+            padding-left: 15px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 1.4em;
+            text-transform: uppercase;
+        }
+
+        /* About Me Styling */
+        .about-text {
+            font-size: 1.1em;
+            color: #4b6584;
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 4px;
+            border-right: 4px solid #b2bec3;
+        }
+
+        /* Education & Projects entries */
+        .entry {
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #edf2f7;
+        }
+
+        .entry:last-child {
+            border-bottom: none;
+        }
+
+        .entry-title {
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #2d3436;
+            display: block;
+        }
+
+        .entry-sub {
+            color: #1a2a6c;
+            font-weight: 600;
+            font-size: 0.95em;
+        }
+
+        .entry-details {
+            display: block;
+            color: #778ca3;
+            font-size: 0.9em;
+            margin-bottom: 8px;
+        }
+
+        /* Skills Tags */
+        .skills-box {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .skill-item {
+            background: #1a2a6c;
+            color: white;
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 500;
+        }
+
+        /* List styling for achievements */
+        .achievement-list {
+            list-style-type: square;
+            color: #4b6584;
+            padding-left: 20px;
+        }
+
+        .achievement-list li {
+            margin-bottom: 15px;
+        }
+
+        .prize-highlight {
+            color: #1a2a6c;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <header>
+            <h1>Samhitha Ananthula</h1>
+            <div class="contact-bar">
+                Email: samhithaananthula11@gmail.com &nbsp; | &nbsp; Phone: +91 8801609222 &nbsp; | &nbsp; 
+                <a href="https://www.linkedin.com/in/samhitha-ananthula-a4bb4b38b" target="_blank">LinkedIn Profile</a>
+            </div>
+        </header>
+
+        <div class="content">
+            
+            <!-- About Me Section -->
+            <section>
+                <h2>About Me</h2>
+                <div class="about-text">
+                    I am a passionate and motivated engineering student with a strong interest in programming and problem-solving. I have a good foundation in C programming, data structures, and basic web development using HTML and CSS. I enjoy learning new concepts and applying them through academic projects and team activities. I am adaptable, hardworking, and continuously working on improving my technical and communication skills to perform better in both academics and future professional opportunities.
+                </div>
+            </section>
+
+            <!-- Education Section -->
+            <section>
+                <h2>Education</h2>
+                <div class="entry">
+                    <span class="entry-title">B.E. in Information Technology</span>
+                    <span class="entry-sub">Vasavi College of Engineering, Hyderabad</span>
+                    <span class="entry-details">Pursuing &bull; Current CGPA: 9.2</span>
+                </div>
+                <div class="entry">
+                    <span class="entry-title">Senior Secondary - Intermediate (MPC)</span>
+                    <span class="entry-sub">SR Junior College</span>
+                    <span class="entry-details">Mathematics, Physics, Chemistry stream</span>
+                </div>
+            </section>
+
+            <!-- Technical Skills Section -->
+            <section>
+                <h2>Technical Skills</h2>
+                <p><strong>Programming Languages:</strong></p>
+                <div class="skills-box">
+                    <div class="skill-item">C</div>
+                    <div class="skill-item">Python</div>
+                    <div class="skill-item">Java</div>
+                </div>
+                <p style="margin-top: 20px;"><strong>Web Technologies:</strong></p>
+                <div class="skills-box">
+                    <div class="skill-item">HTML5</div>
+                    <div class="skill-item">CSS3</div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section>
+                <h2>Key Projects</h2>
+                <div class="entry">
+                    <span class="entry-title">Restaurant Management and Billing System</span>
+                    <span class="entry-sub">Language: C</span>
+                    <p>Developed an automated application to manage restaurant order processing, billing, and menu management efficiently.</p>
+                </div>
+                <div class="entry">
+                    <span class="entry-title">Smart Farming Assistant</span>
+                    <span class="entry-sub">Language: Java</span>
+                    <p>Built a Java-based system to assist farmers with crop monitoring, irrigation planning, and decision-making support.</p>
+                </div>
+                <div class="entry">
+                    <span class="entry-title">Edu-Connect Management System</span>
+                    <span class="entry-sub">Data Structures & C</span>
+                    <p>Designed a C application using data structures to manage student, course, and educational resource information efficiently.</p>
+                </div>
+            </section>
+
+            <!-- Achievements Section -->
+            <section>
+                <h2>Achievements & Certifications</h2>
+                <ul class="achievement-list">
+                    <li><span class="prize-highlight">Awarded Prize in Ideathon 4.0:</span> Developed the <strong>Sakhi Patch</strong>, a wearable device aimed at improving women’s safety through instant emergency alerts.</li>
+                    <li><strong>NPTEL Certificate:</strong> Successfully completed "The Joy of Computing using Python".</li>
+                    <li><strong>Cisco Networking Academy:</strong> Python Essentials 1 - Open EDG Certification (Dec 2024).</li>
+                </ul>
+            </section>
+
+        </div>
+    </div>
+
+</body>
+</html>
